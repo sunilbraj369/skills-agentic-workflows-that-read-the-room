@@ -13,6 +13,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 safe-outputs:
   create-pull-request:
     reviewers: [mona]
@@ -20,10 +21,11 @@ safe-outputs:
 
 Read `notes/mona-notes.md` and follow its editorial guidance.
 
-Use `web-fetch` to review both of these official sources:
+Use `web-fetch` to review these sources:
 
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
 Update `site/content/github-info.md` with concise, practical GitHub guidance based on relevant recent items. Cite the relevant source whenever an update comes from the GitHub Blog or Changelog. Do not change other files.
 Open a pull request for Mona to review. 
